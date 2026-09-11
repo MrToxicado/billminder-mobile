@@ -41,8 +41,9 @@
     },
     "extra": {
       "eas": {
-        "projectId": "replace-with-your-eas-project-id"
+        "projectId": "d48f1224-c4f2-4315-8996-4e05282c54dd"
       }
-    }
+    },
+    "owner": "yuvrajsingh007"
   }
 }

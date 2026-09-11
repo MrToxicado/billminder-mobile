@@ -8,6 +8,8 @@
     "ios": "expo start --ios",
     "android": "expo start --android",
     "web": "expo start --web",
+    "build:android:preview": "npx eas-cli@latest build -p android --profile preview",
+    "build:android:play": "npx eas-cli@latest build -p android --profile production",
     "test": "tsc --module commonjs --target es2020 --outDir .tmp-test src/utils/recurrence.ts src/utils/recurrence.spec.ts src/types/index.ts && node --test .tmp-test/utils/recurrence.spec.js"
   },
   "dependencies": {

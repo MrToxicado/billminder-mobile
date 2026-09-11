@@ -12,11 +12,14 @@
 - [ ] Keep UI visually frozen unless a real issue appears
 
 ### 2. Store and billing blockers
-- [ ] Complete Apple Developer / App Store Connect access
-- [ ] Complete Google Play Console / Android verification flow
+- [ ] Configure EAS for Android production builds
+- [ ] Generate first Android `.aab` and upload it to Google Play internal testing
+- [ ] Create Google Play subscription products (`billminder_monthly`, `billminder_yearly`)
 - [ ] Finish RevenueCat live store configuration
 - [ ] Bind real monthly and yearly products
 - [ ] Verify restore and entitlement flow in a real build
+- [ ] Start Google Play closed test and satisfy tester requirements for production access
+- [ ] Complete Apple Developer / App Store Connect access
 
 ### 3. Build verification
 - [ ] Create a development build
